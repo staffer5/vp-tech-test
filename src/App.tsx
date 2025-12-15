@@ -1,9 +1,10 @@
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { useState } from "react";
 import classes from "./App.module.css";
-import { FilterPanel } from "./components/Filters";
+import { FilterPanel } from "./components/FilterPanel";
 import { Pagination } from "./components/Pagination/Pagination";
 import { ProductLineItem } from "./components/ProductLineItem/ProductLineItem";
+import { SortPanel } from "./components/SortPanel/SortPanel";
 import type { FilterState } from "./types/filters";
 import type { Product } from "./types/product";
 import { useProductListing } from "./utils/useProductListing";
@@ -22,12 +23,14 @@ function App() {
 function ProductListings() {
   const [filters, setFilters] = useState<FilterState>({});
   const [pageNumber, setPageNumber] = useState(1);
+  const [sort, setSort] = useState(1);
 
   const { data, isFetching } = useProductListing({
     slug: "toilets",
     pageSize: PAGE_SIZE,
     pageNumber: pageNumber,
     filters: filters,
+    sort: sort,
   });
 
   const handleFilterChange = (newFilters: FilterState) => {
@@ -44,6 +47,7 @@ function ProductListings() {
       <h1>Product Listings</h1>
       <div className={classes.grid}>
         <div className={classes.filterColumn}>
+          <SortPanel sortValue={sort} onSortChange={setSort} />
           {data?.facets && (
             <FilterPanel
               facets={data.facets}
