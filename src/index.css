@@ -4,19 +4,23 @@
   font-weight: 400;
 
   color-scheme: light dark;
-  
+
   /* Color System */
   --color-bg-primary: light-dark(#ffffff, #1a1a1a);
   --color-bg-secondary: light-dark(#f9f9f9, #2a2a2a);
   --color-bg-hover: light-dark(#f5f5f5, #3a3a3a);
-  
+
   --color-text-primary: light-dark(#000000, #ffffff);
   --color-text-secondary: light-dark(#666666, #999999);
-  
+
   --color-border-primary: light-dark(#e0e0e0, #404040);
   --color-border-secondary: light-dark(#ddd, #555);
   --color-border-hover: light-dark(#999, #666);
-  
+
+  --color-star: light-dark(#ff8c00, #ff8c00);
+  --color-discount-bg: light-dark(#b60707ff, #b25656ff);
+  --color-discount-text: light-dark(#ffffff, #000000);
+
   color: var(--color-text-primary);
   background-color: var(--color-bg-primary);
 

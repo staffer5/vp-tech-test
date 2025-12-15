@@ -26,3 +26,51 @@
   color: var(--color-text-primary);
   margin-bottom: 12px;
 }
+
+.rating {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.stars {
+  color: var(--color-star);
+  font-size: 16px;
+  letter-spacing: 0;
+}
+
+.reviewCount {
+  font-size: 14px;
+  color: var(--color-text-secondary);
+}
+
+.priceContainer {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: auto;
+}
+
+.price {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--color-text-primary);
+  margin: 0;
+}
+
+.wasPrice {
+  font-size: 16px;
+  color: var(--color-text-secondary);
+  text-decoration: line-through;
+}
+
+.discountPrice {
+  background-color: var(--color-discount-bg);
+  color: var(--color-discount-text);
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 600;
+}
