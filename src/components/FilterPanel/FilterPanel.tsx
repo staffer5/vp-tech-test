@@ -8,6 +8,12 @@ type FilterPanelProps = {
   onFilterChange: (filters: FilterState) => void;
 };
 
+/**
+ *
+ * Simple filter panel based on the facets returned, passed directly back into the query.
+ * Minimal implementation but lacks query param usage, therefore browser history and peristence but its a trade off for time here.
+ */
+
 export const FilterPanel = ({
   facets,
   filters,
