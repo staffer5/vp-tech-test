@@ -37,37 +37,3 @@
   opacity: 0.5;
   pointer-events: none;
 }
-
-.pagination {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 16px;
-  margin-top: 32px;
-}
-
-.paginationButton {
-  padding: 8px 16px;
-  border: 1px solid var(--color-border-secondary);
-  border-radius: 4px;
-  background-color: var(--color-bg-secondary);
-  color: var(--color-text-primary);
-  cursor: pointer;
-  font-size: 14px;
-  transition: all 0.2s ease;
-}
-
-.paginationButton:hover:not(:disabled) {
-  background-color: var(--color-bg-hover);
-  border-color: var(--color-border-hover);
-}
-
-.paginationButton:disabled {
-  opacity: 0.5;
-  cursor: not-allowed;
-}
-
-.pageInfo {
-  font-size: 14px;
-  color: var(--color-text-primary);
-}
