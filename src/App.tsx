@@ -2,7 +2,9 @@ import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
 import { useState } from 'react'
 import classes from './App.module.css'
 import { FilterPanel } from './components/Filters'
+import { ProductLineItem } from './components/ProductLineItem/ProductLineItem'
 import type { FilterState } from './types/filters'
+import type { Product } from './types/product'
 import { useProductListing } from './utils/useProductListing'
 
 const queryClient = new QueryClient()
@@ -15,14 +17,6 @@ function App() {
   )
 }
 
-type Product = {
-  id: string
-  productName: string
-  description: string 
-  image: {
-    url: string
-  }
-}
 
 function ProductListings() {
   const [filters, setFilters] = useState<FilterState>({})
@@ -49,10 +43,7 @@ function ProductListings() {
         <div className={classes.productList}>
           <div className={`${classes.productGrid} ${isFetching ? classes.loading : ''}`}>
             {data?.products.map((product: Product) => (
-              <div key={product.id} className={classes.gridItem}>
-                <p className={classes.productTitle}>{product.productName}</p>
-                <img src={product.image.url} alt={product.productName} className={classes.productImage} />
-              </div>
+              <ProductLineItem key={product.id} product={product} />
             ))}
           </div>
         </div>
