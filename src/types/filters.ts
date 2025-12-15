@@ -1,9 +1,9 @@
-export interface RangeValue {
+export type RangeValue = {
   gte?: number;
   lte?: number;
 }
 
-export interface FacetOption {
+export type FacetOption = {
   identifier: string;
   value: string | RangeValue;
   displayValue: string;
@@ -11,7 +11,7 @@ export interface FacetOption {
   priority: number;
 }
 
-export interface Facet {
+export type Facet = {
   identifier: string;
   displayName: string;
   priority: number;
@@ -19,7 +19,7 @@ export interface Facet {
   facetType: 10 | 20;
 }
 
-export interface FacetFilter {
+export type FacetFilter = {
   identifier: string;
   value: string | RangeValue;
 }
