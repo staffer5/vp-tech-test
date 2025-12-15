@@ -1,3 +1,4 @@
+// abstracted version of the product type from the API
 export type Product = {
   id: string
   productName: string
