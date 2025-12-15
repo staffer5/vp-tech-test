@@ -1,14 +1,18 @@
-import type { Facet, FacetFilter } from '../../types/filters';
-import { CheckboxFilter } from './CheckboxFilter';
-import styles from './FilterGroup.module.css';
+import type { Facet, FacetFilter } from "../../../types/filters";
+import { CheckboxFilter } from "./CheckboxFilter";
+import styles from "./FilterGroup.module.css";
 
 type FilterGroupProps = {
   facet: Facet;
   selectedValue?: FacetFilter[];
   onChange: (value: FacetFilter[]) => void;
-}
+};
 
-export const FilterGroup = ({ facet, selectedValue, onChange }: FilterGroupProps) => {
+export const FilterGroup = ({
+  facet,
+  selectedValue,
+  onChange,
+}: FilterGroupProps) => {
   return (
     // Simple HTML based accordion for performance
     <details className={styles.filterGroup} open>

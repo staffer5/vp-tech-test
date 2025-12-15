@@ -1,19 +1,18 @@
 import type { Facet, FilterState } from "../../types/filters";
-import { FilterGroup } from "./FilterGroup";
+import { FilterGroup } from "./components/FilterGroup";
 import styles from "./FilterPanel.module.css";
 
 type FilterPanelProps = {
   facets: Facet[];
   filters: FilterState;
   onFilterChange: (filters: FilterState) => void;
-}
+};
 
 export const FilterPanel = ({
   facets,
   filters,
   onFilterChange,
 }: FilterPanelProps) => {
-
   // Sort facets by priority here instead of query to keep source of truth centralized
   const sortedFacets = [...facets].sort((a, b) => a.priority - b.priority);
 
@@ -21,18 +20,17 @@ export const FilterPanel = ({
     facetIdentifier: string,
     value: FilterState[string]
   ) => {
-
     const updatedFilters = {
       ...filters,
-      [facetIdentifier]: value
+      [facetIdentifier]: value,
     };
-    
-  // Remove empty filter arrays to keep state clean
-  const cleanedFilters = Object.fromEntries(
-    Object.entries(updatedFilters).filter(([, v]) => v.length)
-  );
 
-  onFilterChange(cleanedFilters);
+    // Remove empty filter arrays to keep state clean
+    const cleanedFilters = Object.fromEntries(
+      Object.entries(updatedFilters).filter(([, v]) => v.length)
+    );
+
+    onFilterChange(cleanedFilters);
   };
 
   return (

@@ -1,0 +1,50 @@
+.sortPanel {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  background-color: var(--color-bg-secondary);
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid var(--color-border-primary);
+  margin-bottom: 16px;
+}
+
+.sortPanel h2 {
+  margin: 0 0 16px 0;
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--color-text-primary);
+  display: inline-block;
+}
+
+.sortOptions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.sortOption {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 4px;
+  transition: background-color 0.2s ease;
+}
+
+.sortOption:hover {
+  background-color: var(--color-bg-hover);
+}
+
+.radioInput {
+  cursor: pointer;
+  width: 16px;
+  height: 16px;
+}
+
+.radioLabel {
+  font-size: 14px;
+  color: var(--color-text-primary);
+  user-select: none;
+}
