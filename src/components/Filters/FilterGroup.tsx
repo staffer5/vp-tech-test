@@ -2,7 +2,7 @@ import type { Facet, FacetFilter } from '../../types/filters';
 import { CheckboxFilter } from './CheckboxFilter';
 import styles from './FilterGroup.module.css';
 
-interface FilterGroupProps {
+type FilterGroupProps = {
   facet: Facet;
   selectedValue?: FacetFilter[];
   onChange: (value: FacetFilter[]) => void;

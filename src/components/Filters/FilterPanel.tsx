@@ -2,7 +2,7 @@ import type { Facet, FilterState } from "../../types/filters";
 import { FilterGroup } from "./FilterGroup";
 import styles from "./FilterPanel.module.css";
 
-interface FilterPanelProps {
+type FilterPanelProps = {
   facets: Facet[];
   filters: FilterState;
   onFilterChange: (filters: FilterState) => void;

@@ -1,7 +1,7 @@
 import type { FacetFilter, FacetOption, RangeValue } from '../../types/filters';
 import styles from './CheckboxFilter.module.css';
 
-interface CheckboxFilterProps {
+type CheckboxFilterProps = {
   options: FacetOption[];
   selectedValue?: FacetFilter[];
   onChange: (value: FacetFilter[]) => void;
